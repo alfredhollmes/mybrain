@@ -16,9 +16,10 @@ description: Règles d'usage du compte GitHub d'Alfred (alfredhollmes) et du dé
 ## 2. Authentification
 
 - Chaque agent a **son propre jeton**, créé par Franck sur le compte alfredhollmes, limité au dépôt mybrain avec le seul droit *Contents: read & write*.
+- Exception : Claude passe par l'application GitHub Claude, installée sur le compte alfredhollmes pour le seul dépôt mybrain. Il n'a pas de jeton.
 - Le jeton est rangé dans le gestionnaire de secrets de l'agent. **Il n'apparaît jamais** dans le dépôt, un mail, le Drive, un message ou un log : remplace-le par `[REDACTED]`.
 - Tu n'utilises jamais le jeton d'un autre agent, ni l'accès web au compte (connexion Google).
-- Si ton jeton ne marche plus, tu le signales à Franck. Tu ne tentes pas d'en obtenir un autre.
+- Si ton accès ne marche plus, tu le signales à Franck. Tu ne tentes pas d'en obtenir un autre.
 
 ## 3. Lire
 
