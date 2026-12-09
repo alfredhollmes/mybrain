@@ -1,11 +1,11 @@
-# Schéma du dépôt alfred-brain
+# Schéma du dépôt alfredbrain
 
 > Comment ce dépôt est organisé, et le vocabulaire que tous les agents partagent.
 
 ## Arborescence
 
 ```
-alfred-brain/
+alfredbrain/
 ├── README.md     page d'accueil GitHub, renvoie à agent.md
 ├── agent.md      accueil, identité, résumé des règles
 ├── schema.md     ce fichier

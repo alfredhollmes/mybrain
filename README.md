@@ -1,4 +1,4 @@
-# alfred-brain
+# alfredbrain
 
 Le cerveau partagé d'Alfred Hollmes, l'assistant personnel de Franck Isabel.
 
