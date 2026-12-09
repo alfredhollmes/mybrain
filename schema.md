@@ -1,11 +1,11 @@
-# Schéma du dépôt alfredbrain
+# Schéma du dépôt mybrain
 
 > Comment ce dépôt est organisé, et le vocabulaire que tous les agents partagent.
 
 ## Arborescence
 
 ```
-alfredbrain/
+mybrain/
 ├── README.md     page d'accueil GitHub, renvoie à agent.md
 ├── agent.md      accueil, identité, résumé des règles
 ├── schema.md     ce fichier
@@ -24,10 +24,7 @@ alfredbrain/
 
 ## Git
 
-- Récupère la dernière version (`git pull`) avant de lire ou de modifier.
-- Un commit par modification cohérente, avec un message en français qui dit ce qui change.
-- Signe tes commits avec ton nom d'agent : `Agent: <hermes|claude|chatgpt>` en dernière ligne du message.
-- Ne réécris jamais l'historique (pas de `push --force`).
+Règles d'usage du dépôt (pull, commits, branches, interdits) : voir le skill [github](skills/github/SKILL.md).
 
 ## Vocabulaire commun
 
